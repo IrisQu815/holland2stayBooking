@@ -8,8 +8,7 @@ A Python script that monitors [Holland2Stay](https://holland2stay.com) for new r
 - **Multi-city support** — Watch Amsterdam, Utrecht, Rotterdam, Den Haag, and many more
 - **Customizable filters** — Set maximum rent and minimum rent allowance thresholds
 - **Instant notifications** — Telegram
-- **Auto-booking** — Automatically navigates to new listings, clicks "Book", solves reCAPTCHA, and clicks "Continue to payment"
-- **Auto CAPTCHA solving** — Integrates with 2Captcha service (~$0.003 per solve)
+- **Auto-booking** — Automatically navigates to new listings and books
 - **System health checks** — Sends morning (8 AM) and evening (8 PM) active notices
 - **Error alerting** — Notifies you if errors exceed 10 per hour
 
