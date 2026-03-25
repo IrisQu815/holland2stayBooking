@@ -1,43 +1,25 @@
-# 默认有三种通知方式，不需要的可以注释掉
-telegram:
-  token: "xxxxxx"
-  chat_id: "xxxxxx"
+captcha_solver:
+  api_key: 68748bcbf752bd39bf3c27510db679c8
+  enabled: true
+  sitekey: 6LfqbU4rAAAAAFjz1TqODoZBxk4NmYPqQNw0COdv
 
-# bark:
-#   base: "xxxxxx"
-#   key: "xxxxxx"
-
-# twilio:
-#   account_sid: "xxxxxx"
-#   auth_token: "xxxxxx"
-#   from: "+xxxxxx"
-#   to: "+31xxxxxx"
-
-# 房源扫描的设置
-scan_settings:
-  interval_seconds: 2          # 每几秒扫描一次
-  basic_rent_limit: 2000       # 基本租金上限
-  allowance_threshold: 0       # 房补金额下限，如果设为0则关注所有房子（或者注释掉），如果大于0（其实只需要1即可），则只关注有房补的房子。
-  timezone: "Europe/Amsterdam"
-
-# 以下是需要关注的城市，不需要的可以注释掉
 cities:
   "24": "Amsterdam"
   "110": "Diemen"
   "27": "Utrecht"
-  "90": "Den Haag"
+  # "90": "Den Haag"
   "6249": "Amersfoort"
   "26": "Delft"
   "25": "Rotterdam"
   "6209": "Maarssen"
-  # "28": "Den Bosch"
-  # "29": "Eindhoven"
+  "28": "Den Bosch"
+  "29": "Eindhoven"
   # "320": "Arnhem"
-  # "545": "Groningen"
+  "545": "Groningen"
   # "6051": "Nieuwegein"
   # "6088": "Zoetermeer"
   # "6090": "Maastricht"
-  # "6093": "Tilburg"
+  "6093": "Tilburg"
   # "6099": "Helmond"
   # "620": "Dordrecht"
   # "619": "Capelle aan den IJssel"
@@ -46,3 +28,27 @@ cities:
   # "6224": "Rijswijk"
   # "6145": "Zeist"
   # "616": "Haarlem"
+
+h2s_account:
+  auto_book: true
+  captcha_wait_seconds: 120
+  email: Ruilinxiao0710@outlook.com
+  password: j12345678.
+
+prewarm_schedule:
+  end: '18:10'
+  start: '07:50'
+  timezone: Europe/Amsterdam
+
+scan_settings:
+  allowance_threshold: 0
+  basic_rent_limit: 1000
+  exclude_students_only: true    # Skip listings marked "Students only"
+  excluded_buildings:             # Skip listings whose url_key starts with any of these prefixes
+    - einsteindreef
+  interval_seconds: 40
+  timezone: Europe/Amsterdam
+
+telegram:
+  chat_id: '8530128123'
+  token: 8510356998:AAFjPCqCS4xmLJMLGXi93qL7ZqDKQZSSPVU

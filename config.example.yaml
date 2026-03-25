@@ -1,0 +1,67 @@
+# ──────────────────────────────────────────────
+# Copy this file to config.yaml and fill in your values.
+# ──────────────────────────────────────────────
+
+# Holland2Stay account (required for auto-booking)
+h2s_account:
+  email: "your_email@example.com"
+  password: "your_password"
+  auto_book: true
+  captcha_wait_seconds: 120
+
+# 2Captcha automatic CAPTCHA solver
+# Sign up at https://2captcha.com and copy your API key.
+# Set enabled: false to solve CAPTCHAs manually in the browser.
+captcha_solver:
+  enabled: false
+  api_key: "your_2captcha_api_key"
+  sitekey: ""   # Leave blank — auto-detected on first booking and saved here
+
+# Hours when CAPTCHA pre-warming runs (Europe/Amsterdam time)
+# Pre-warming keeps a fresh token ready so booking is instant.
+prewarm_schedule:
+  start: "07:50"
+  end: "18:10"
+  timezone: Europe/Amsterdam
+
+# Telegram notifications (required)
+# See README for how to create a bot and get your chat_id.
+telegram:
+  token: "your_telegram_bot_token"
+  chat_id: "your_telegram_chat_id"
+
+# Cities to monitor — uncomment the ones you want
+cities:
+  "24": "Amsterdam"
+  "110": "Diemen"
+  "27": "Utrecht"
+  "90": "Den Haag"
+  "6249": "Amersfoort"
+  "26": "Delft"
+  "25": "Rotterdam"
+  "6209": "Maarssen"
+  "28": "Den Bosch"
+  "29": "Eindhoven"
+  # "320": "Arnhem"
+  "545": "Groningen"
+  # "6051": "Nieuwegein"
+  # "6088": "Zoetermeer"
+  # "6090": "Maastricht"
+  "6093": "Tilburg"
+  # "6099": "Helmond"
+  # "620": "Dordrecht"
+  # "619": "Capelle aan den IJssel"
+  # "6211": "Sittard"
+  # "6217": "Nijmegen"
+  # "6224": "Rijswijk"
+  # "6145": "Zeist"
+  # "616": "Haarlem"
+
+# Scanning & filtering
+scan_settings:
+  interval_seconds: 40            # How often to poll the API (seconds)
+  basic_rent_limit: 1000          # Skip listings with basic rent >= this value (EUR)
+  allowance_threshold: 0          # Min rent allowance; 0 = all, 1+ = only with allowance
+  exclude_students_only: true     # Skip listings marked "Students only"
+  excluded_buildings: []          # Skip listings whose url_key starts with these prefixes
+  timezone: Europe/Amsterdam
