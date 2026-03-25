@@ -56,8 +56,6 @@ captcha_solver:
   api_key: "your_2captcha_api_key"
 ```
 
-Set `enabled: false` to disable auto-solving (the browser will wait for you to solve it manually).
-
 #### Telegram Notifications
 
 1. Search for **@BotFather** in Telegram and send `/start`
